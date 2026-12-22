@@ -320,6 +320,17 @@ class Runner:
 
         output = "".join(p.get("text", "") for p in parts)
 
+        if not output.strip():
+            fallback_payload = {
+                "contents": [{"role": "user", "parts": [{"text": message}]}],
+                "generationConfig": {"maxOutputTokens": 2048},
+            }
+            if getattr(agent, "instructions", None):
+                fallback_payload["systemInstruction"] = {"parts": [{"text": agent.instructions}]}
+            data = await asyncio.to_thread(_post_gemini, fallback_payload)
+            parts = data["candidates"][0]["content"].get("parts", [])
+            output = "".join(p.get("text", "") for p in parts)
+
         class Result:
             final_output = output
         return Result()
