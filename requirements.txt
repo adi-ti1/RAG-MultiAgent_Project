@@ -1,0 +1,8 @@
+streamlit>=1.39
+python-dotenv>=1.0
+pyyaml>=6.0
+requests>=2.31
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib

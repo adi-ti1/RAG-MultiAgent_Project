@@ -1,0 +1,34 @@
+name,duration_ms,meta
+runner.run,12621.81,{'agent': 'Router'}
+runner.run,2650.90,{'agent': 'Reasoner'}
+coordinator.handle,15272.79,{}
+runner.run,1176.84,{'agent': 'Router'}
+runner.run,4487.82,{'agent': 'Knowledge'}
+coordinator.handle,5664.78,{}
+iteration,5664.80,{'prompt': 'what is RAG?'}
+runner.run,2374.23,{'agent': 'Router'}
+runner.run,3409.44,{'agent': 'Knowledge'}
+coordinator.handle,5783.75,{}
+iteration,5783.76,{'prompt': 'what is RAG?'}
+runner.run,1487.73,{'agent': 'Router'}
+runner.run,4390.69,{'agent': 'Knowledge'}
+coordinator.handle,5878.56,{}
+iteration,5878.58,{'prompt': 'what is RAG?'}
+runner.run,1649.62,{'agent': 'Router'}
+runner.run,2410.04,{'agent': 'Reasoner'}
+coordinator.handle,4059.80,{}
+iteration,4059.81,{'prompt': 'break down steps to schedule a meeting'}
+runner.run,1379.38,{'agent': 'Router'}
+runner.run,2082.16,{'agent': 'Reasoner'}
+coordinator.handle,3461.61,{}
+iteration,3461.62,{'prompt': 'break down steps to schedule a meeting'}
+runner.run,1283.89,{'agent': 'Router'}
+runner.run,2471.57,{'agent': 'Reasoner'}
+coordinator.handle,3755.49,{}
+iteration,3755.50,{'prompt': 'break down steps to schedule a meeting'}
+runner.run,1167.94,{'agent': 'Router'}
+runner.run,2514.87,{'agent': 'Knowledge'}
+coordinator.handle,3682.86,{}
+runner.run,1283.01,{'agent': 'Router'}
+runner.run,2518.59,{'agent': 'Reasoner'}
+coordinator.handle,3801.63,{}
